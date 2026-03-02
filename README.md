@@ -41,8 +41,4 @@ Entrepreneurship: Outside of my dev work, I manage a startup jewellery brand.
 Email: aggarwalaman1724@gmail.com 
 
 
-LinkedIn: Aman Aggarwal 
-
-Just let me know in the chat if you'd like to adjust any of these details or add more specific project links!
-
-Would you like me to add a specific "Portfolio" section with more details on your individual coding projects?
+LinkedIn: Aman Aggarwal (https://www.linkedin.com/in/aman-aggarwal-530129231/)
